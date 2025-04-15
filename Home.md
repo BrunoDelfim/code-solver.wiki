@@ -8,11 +8,12 @@ Code Solver is a free and collaborative platform to practice programming logic a
 
 ## Seções / Sections
 
-- [Como Usar / How to Use](./Como-Usar---How-to-Use)
-- [Tipos de Questões / Types of Questions](./Tipos-de-Questoes---Types-of-Questions)
-- [Exemplos de Uso / Usage Examples](./Exemplos-de-Uso---Usage-Examples)
+- [Como Usar / How to Use](./How-to-Use)
+- [Tipos de Questões / Types of Questions](./Types-of-Questions)
+- [Exemplos de Uso / Usage Examples](./Usage-Examples)
 - [FAQ](./FAQ)
-- [Contribua com a Wiki / Contribute to the Wiki](./Contribua-com-a-Wiki---Contribute-to-the-Wiki)
+- [Contribua com a Wiki / Contribute to the Wiki](./Contribute-to-the-Wiki)
+- [Explicação do uso / Explanation of use](./Use)
 
 ---
 
