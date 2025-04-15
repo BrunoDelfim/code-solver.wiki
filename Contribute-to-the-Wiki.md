@@ -5,7 +5,7 @@
 - Clique em “Edit” no topo da página.
 - Faça sua edição usando Markdown.
 - Salve com um resumo claro da modificação feita.
-
+---
 - Click "Edit" at the top of the page.  
 - Make your changes using Markdown.  
 - Save with a clear summary of what you changed.
@@ -16,7 +16,7 @@
 - Explicações de desafios  
 - Traduções  
 - Correções de texto  
-
+---
 - New usage examples  
 - Challenge explanations  
 - Translations  
