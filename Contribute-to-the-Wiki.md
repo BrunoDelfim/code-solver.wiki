@@ -6,9 +6,9 @@
 - Faça sua edição usando Markdown.
 - Salve com um resumo claro da modificação feita.
 
-Click "Edit" at the top of the page.  
-Make your changes using Markdown.  
-Save with a clear summary of what you changed.
+- Click "Edit" at the top of the page.  
+- Make your changes using Markdown.  
+- Save with a clear summary of what you changed.
 
 ## O que você pode adicionar / What you can add
 
@@ -17,7 +17,7 @@ Save with a clear summary of what you changed.
 - Traduções  
 - Correções de texto  
 
-New usage examples  
-Challenge explanations  
-Translations  
-Text improvements  
+- New usage examples  
+- Challenge explanations  
+- Translations  
+- Text improvements  
